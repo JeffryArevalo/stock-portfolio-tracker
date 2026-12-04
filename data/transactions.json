@@ -1685,6 +1685,14 @@
       "symbol": "MDT",
       "shares": 1,
       "price": 85.91
+    },
+    {
+      "id": "mx8uk6o3kg8b9q",
+      "date": "2026-12-03",
+      "type": "sell",
+      "symbol": "CMCSA",
+      "shares": 40,
+      "price": 24.79
     }
   ]
 }
